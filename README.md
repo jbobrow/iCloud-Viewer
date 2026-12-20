@@ -5,7 +5,7 @@
   
   **View and download photos from shared iCloud albums**
   
-  ✨ [**Try it live at icloudviewer.com**](https://icloudviewer.com) ✨
+  ✨ [**Try it live at icloudviewer.jonbobrow.com**](https://icloudviewer.jonbobrow.com) ✨
   
   ![](https://img.shields.io/badge/deployment-Google%20Cloud%20Run-4285F4?logo=google-cloud)
   ![](https://img.shields.io/badge/license-MIT-blue)
@@ -26,7 +26,7 @@
 ## Usage
 
 1. Get a shared iCloud album link from Photos app
-2. Paste the link at [icloudviewer.com](https://icloudviewer.com)
+2. Paste the link at [icloudviewer.jonbobrow.com](https://icloudviewer.jonbobrow.com)
 3. View, filter, and download your photos!
 
 ## Deploy Your Own
